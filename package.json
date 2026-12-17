@@ -1,0 +1,17 @@
+{
+  "name": "content-validation-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A sanitized Playwright demo for comparing production and preview page content.",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}
